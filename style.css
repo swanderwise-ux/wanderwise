@@ -1,0 +1,11 @@
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#f8f9fa;color:#222;scroll-behavior:smooth;}
+.nav{position:fixed;top:0;left:0;right:0;padding:20px 40px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.7);backdrop-filter:blur(15px);z-index:100;}
+.nav ul{display:flex;gap:30px;list-style:none;}
+.nav a{text-decoration:none;color:#111;font-weight:600;}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:#0d0d0d;color:white;padding:20px;}
+.threeD{font-size:4rem;font-weight:900;text-shadow:0 0 20px #00eaff,0 0 40px #00eaff;}
+.section{padding:100px 40px;text-align:center;}
+.services .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:40px;}
+.card{padding:30px;background:white;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.1);transition:0.3s;}
+.card:hover{transform:translateY(-10px);box-shadow:0 15px 35px rgba(0,0,0,0.15);}
+.footer{padding:40px;background:#111;color:white;text-align:center;margin-top:40px;}
